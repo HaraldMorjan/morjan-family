@@ -13,6 +13,7 @@ Each app under `apps/` is independent (own Pages project + custom domain).
 | `apps/harald` | Green software developer | `harald.morjan.family` |
 | `apps/katy` | Proud tech mom (warm coral) | `katy.morjan.family` |
 | `apps/trips` | Trip log (places + photos) | `trips.morjan.family` |
+| [`sky-finder`](https://github.com/HaraldMorjan/sky-finder) (own repo) | Constellation finder (green night sky) | `stars.morjan.family` |
 | `apps/api` | Upload API + trip catalog (Worker) | `api.morjan.family` |
 
 ## Local preview
