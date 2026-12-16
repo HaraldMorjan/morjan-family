@@ -397,7 +397,8 @@ body.theme-day .sky-option[aria-pressed="true"] {
   font-weight: 700;
   letter-spacing: -0.02em;
   color: #fff;
-  background: linear-gradient(145deg, color-mix(in srgb, var(--star) 78%, white), var(--star));
+  /* darkened so white names keep >= 4.5:1 contrast at the lightest stop */
+  background: linear-gradient(145deg, color-mix(in srgb, var(--star) 78%, black), color-mix(in srgb, var(--star) 62%, black));
   border: 1px solid rgba(255, 255, 255, 0.28);
   box-shadow:
     0 12px 28px rgba(0, 0, 0, 0.28),
